@@ -1,0 +1,30 @@
+/* Change the site colours here. --bg background, --m visuals, --text text. */
+:root {
+  color-scheme: dark;
+  --bg: #2e3436;
+  --panel: #272c2e;
+  --m: #cc00cc;
+  --text: #cc00cc;
+  --line: rgba(204, 0, 204, 0.35);
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+:root {
+  --on: #fff;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #cc00cc;
+  --panel: #c000c0;
+  --m: #2e3436;
+  --text: #2e3436;
+  --line: rgba(46, 52, 54, 0.4);
+  --on: #cc00cc;
+}
+:root.soft {
+  --text: #f2ccf2;
+}
+:root[data-theme="light"].soft {
+  --text: #fff;
+}

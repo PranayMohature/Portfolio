@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml" />
+    <title>Pranay Mohature, Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Pranay Mohature, software engineer (C++/Qt)."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/icons.css" />
+    <link rel="stylesheet" href="css/openwork.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <a class="logo" href="#home" aria-label="Pranay Mohature, home">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path pathLength="1" d="M12 48V16h8a9 9 0 0 1 0 18h-8" />
+            <path pathLength="1" d="M34 48V16l9 14 9-14v32" />
+            <circle cx="12" cy="48" r="4.5" />
+            <circle cx="52" cy="48" r="4.5" />
+          </svg>
+        </a>
+        <a href="#about">About</a><a href="#skills">Skills</a
+        ><a href="#experience">Experience</a><a href="#projects">Projects</a
+        ><a href="#education">Education</a><a href="#contact">Contact</a>
+        <button id="theme">◐ Theme</button
+        ><button id="soft" aria-pressed="false">Comfort Mode</button>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <h1>Pranay Mohature</h1>
+        <p>
+          Software Engineer building programming software ,SDKs and APIs in C++ and Qt,
+          with a growing hand in product and business development.
+        </p>
+        <div class="row">
+          <a class="btn fill" href="#projects">See my projects</a
+          ><a class="btn" href="#contact">Contact me</a>
+        </div>
+        <div class="rung">
+          <h3>Run my ladder logic</h3>
+          <p>Close all three contacts to energise the output.</p>
+          <div class="ladder">
+            <i class="wire live"></i
+            ><button class="c" aria-pressed="false">┤ ├ C++ / Qt</button>
+            <i class="wire"></i
+            ><button class="c" aria-pressed="false">
+              ┤ ├ Software &amp; development
+            </button>
+            <i class="wire"></i
+            ><button class="c" aria-pressed="false">┤ ├ Business sense</button>
+            <i class="wire"></i><span class="coil" id="coil">Product</span
+            ><i class="wire"></i>
+          </div>
+          <p id="status" aria-live="polite">Output is off.</p>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About me</h2>
+        <div class="about">
+          <div>
+            <p>
+              I have 2.8+ years of experience in C++/Qt Software development, software
+              architecture and SDK/API development. I extend existing
+              programming software with new modules and features that
+              programmers use every day.
+            </p>
+            <p>
+              I also work directly with customers and system integrators, and
+              I’m pursuing an MBA in Business Analytics to connect engineering
+              with product strategy.
+            </p>  
+            <ul class="chips">
+              <li>Business development</li>
+              <li>Customer and integrator engagement</li>
+              <li>Project ownership</li>
+              <li>Cross-functional collaboration</li>
+            </ul>
+          </div>
+          <div class="photo">
+            <img
+              id="me"
+              src="assets/images/profile.jpeg"
+              alt="Portrait of Pranay Mohature"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Technical skills</h2>
+        <div class="row" id="filters" style="margin: 0"></div>
+        <ul class="chips" id="list" aria-live="polite"></ul>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="jobs">
+          <div class="tabs">
+            <button class="t" aria-pressed="true" data-j="fatek">
+              Fatek Automation</button
+            ><button class="t" aria-pressed="false" data-j="verolt">
+              Verolt Technologies
+            </button>
+          </div>
+          <div>
+            <article id="fatek">
+              <h3>C++/QT R &amp; D Software Engineer</h3>
+              <p>Fatek Automation Corporation, Feb 2025 to present</p>
+              <ul class="pts">
+                <li>
+                  Develop and enhance FATEK’s PLC programming software with new
+                  modules and features using C++ and Qt tech stack.
+                </li>
+                <li>
+                  Designed and built a Communication Protocol SDK/API for direct
+                  PLC hardware communication.
+                </li>
+                <li>
+                  Independently developed and delivered multiple software modules in
+                  a year.
+                </li>
+                <li>
+                  Support business development through exhibitions, plant
+                  visits, product demos and technical discussions.
+                </li>
+                <li>
+                  Gather requirements, support lead follow-ups and map product
+                  capabilities to customer needs.
+                </li>
+              </ul>
+            </article>
+            <article id="verolt" hidden>
+              <h3>Trainee Software Engineer</h3>
+              <p>Verolt Technologies Pvt. Ltd, Feb 2024 to Nov 2024</p>
+              <ul class="pts">
+                <li>
+                  Played a pivotal role in a live instrument cluster project for
+                  electric vehicles [EV].
+                </li>
+                <li>
+                  Implemented dynamic feature toggling and contributed to GPS
+                  navigation and real-time UI updates.
+                </li>
+                <li>
+                  Built with C++, QML and Qt, including QAbstractListModel, Open Street API, Git and
+                  supported software–hardware debugging.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <details open>
+          <summary><h3>Communication Protocol SDK / API</h3></summary>
+          <div>
+            <p>
+              A reusable SDK for talking directly to PLC hardware, designed and
+              developed independently at Fatek.
+            </p>
+            <ul class="pts">
+              <li>
+                Protocol handling, packet construction and data parsing over
+                Ethernet, serial and USB.
+              </li>
+              <li>Modular, reusable interfaces for future integrations.</li>
+              <li>
+                Companion C++ test utilities to validate reliability and
+                protocol correctness.
+              </li>
+            </ul>
+            <ul class="chips">
+              <li>C++</li>
+              <li>Qt Core [qt5 and qt 6]</li>
+              <li>CMake</li>
+              <li>TCP/IP</li>
+              <li>Qt Networks Library</li>
+              <li>RS232/RS485</li>
+              <li>USB</li>
+              <li>Modbus</li>
+              <li>Wireshark</li>
+              <li>Python</li>
+              <li>Gitlab</li>
+              <li>Node.js</li>
+              <li>Dockers</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary><h3>EV Instrument Cluster</h3></summary>
+          <div>
+            <p>
+              A real-time instrument cluster for electric vehicles, built at
+              Verolt Technologies.
+            </p>
+            <ul class="pts">
+              <li>
+                Feature toggler to enable or disable features for a modular,
+                scalable design.
+              </li>
+              <li>
+                Navigation module with real-time GPS data and an intuitive UI.
+              </li>
+              <li>
+                Worked with a cross-functional team on efficiency, reliability
+                and industry standards.
+              </li>
+            </ul>
+            <ul class="chips">
+              <li>Qt/QML</li>
+              <li>C++</li>
+              <li>Backend models</li>
+              <li>HMI</li>
+              <li>QAbstractListModel</li>
+              <li>Python</li>
+              <li>Gitlab</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary><h3>Artful Royalties AI</h3></summary>
+          <div>
+            <p>
+              A subscription-based AI image platform that aims to pay artists fairly
+              when their artwork is used to train models. Built at MIT-ADT University.
+            </p>
+            <ul class="pts">
+              <li>
+                Trained deep learning models on high-quality, artist-contributed
+                artworks to generate realistic images from user prompts.
+              </li>
+              <li>
+                Designed a revenue-sharing system that promotes ethical AI and returns
+                value to contributors.
+              </li>
+              <li>
+                Focused on a scalable architecture and a user-friendly design for both
+                artists and subscribers.
+              </li>
+            </ul>
+            <ul class="chips">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>Machine Learning</li>
+              <li>Deep Learning</li>
+              <li>React.js</li>
+              <li>Azure</li>
+              <li>Github</li>
+              <li>HuggingFace api</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="edu">
+          <span>2025 to present</span>
+          <div>
+            <h3>MBA in Business Analytics</h3>
+            <p>
+              Dr. D.Y. Patil Center of Online Learning, Pimpri, Pune. CGPA
+              9.41/10
+            </p>
+          </div>
+          <span>2020 to 2024</span>
+          <div>
+            <h3>B.Tech in Computer Science and Engineering</h3>
+            <p>MIT-ADT University. CGPA 8.67/10</p>
+          </div>
+          <span>2018 to 2020</span>
+          <div>
+            <h3>Higher Secondary Certificate (12th, MSBSHSE)</h3>
+            <p>Adarsh Sanskar Vidyalaya. 82%</p>
+          </div>
+          <span>2018</span>
+          <div>
+            <h3>Secondary School Certificate (10th, CBSE)</h3>
+            <p>Sunflag School. 82%</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <footer id="contact">
+      <div class="fx-in">
+        <h2>Let’s talk</h2>
+        <p>
+          Have a software development role, a product idea or a business
+          problem? Send me a message.
+        </p>
+        <div class="row fx-row">
+          <a class="btn fill" href="mailto:Pranaymohature54@gmail.com">Email me</a>
+          <button id="copy">Copy email address</button>
+          <a class="btn" href="https://linkedin.com/in/pranay-mohature" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="tel:+919665870721">+91 96658 70721</a>
+          <button data-src="screen" aria-pressed="false">🔊 React to computer audio</button>
+        </div>
+        <p>Pranaymohature54@gmail.com</p>
+        <p class="fx-msg" aria-live="polite">Move your cursor to stir the colours.</p>
+        <p>© 2026 Pranay Mohature</p>
+      </div>
+    </footer>
+    <div id="bar"></div>
+    <div id="cur"><i></i></div>
+    <button id="cv">📄 Resume</button>
+    <div id="view" role="dialog" aria-modal="true" aria-label="Resume" hidden>
+      <div>
+        <a
+          class="btn fill"
+          href="assets/resume/Pranay_Mohature_Resume.pdf"
+          download
+          >Download PDF</a
+        >
+        <a
+          class="btn"
+          href="assets/resume/Pranay_Mohature_Resume.pdf"
+          target="_blank"
+          >Open PDF</a
+        >
+        <button id="close">Close</button>
+        <img alt="Resume page 1" src="assets/resume/page-1.jpg" /><img
+          alt="Resume page 2"
+          src="assets/resume/page-2.jpg"
+        />
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/openwork.js"></script>
+    <script src="js/footer.js"></script>
+  </body>
+</html>
